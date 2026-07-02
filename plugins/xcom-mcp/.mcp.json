@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "xcom": {
+      "command": "./scripts/run-xcom-mcp.sh",
+      "args": [],
+      "cwd": ".",
+      "note": "Read-only X.com MCP server. Reads each user's private credentials from ~/.xcom-mcp.env by default."
+    }
+  }
+}

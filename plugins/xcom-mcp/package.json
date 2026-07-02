@@ -1,0 +1,42 @@
+{
+  "name": "xcom-mcp",
+  "version": "0.1.0",
+  "description": "A read-only MCP server for X.com API access.",
+  "type": "module",
+  "homepage": "https://github.com/rajbuzzz/x-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rajbuzzz/x-mcp.git",
+    "directory": "plugins/xcom-mcp"
+  },
+  "bin": {
+    "xcom-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "check:secrets": "../../scripts/check-secrets.sh",
+    "dev": "tsx src/index.ts",
+    "setup": "./scripts/setup.sh",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "x",
+    "twitter"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.0",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}

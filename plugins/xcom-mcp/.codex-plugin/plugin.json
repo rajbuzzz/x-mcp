@@ -1,0 +1,42 @@
+{
+  "name": "xcom-mcp",
+  "version": "0.1.0",
+  "description": "Read X.com data through a local MCP server backed by the X API.",
+  "author": {
+    "name": "rajbuzzz",
+    "url": "https://github.com/rajbuzzz"
+  },
+  "homepage": "https://github.com/rajbuzzz/x-mcp",
+  "repository": "https://github.com/rajbuzzz/x-mcp",
+  "license": "MIT",
+  "keywords": [
+    "x",
+    "x-com",
+    "twitter",
+    "mcp",
+    "social-media",
+    "api"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "X.com MCP",
+    "shortDescription": "Read X.com profiles, tweets, followers, and recent search results",
+    "longDescription": "X.com MCP packages a local read-only MCP server for the X API. It can read the authenticated account, resolve users, fetch tweets, list followers and following, search recent public posts where the user's app plan allows it, and make constrained GET requests to X API v2 endpoints. Credentials are loaded from a private local environment file instead of the plugin manifest or repository.",
+    "developerName": "rajbuzzz",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://github.com/rajbuzzz/x-mcp",
+    "defaultPrompt": [
+      "Use X.com MCP to read my authenticated X profile.",
+      "Fetch recent posts from this X user.",
+      "Search recent X posts about this topic."
+    ],
+    "brandColor": "#111111",
+    "composerIcon": "./assets/xcom-mcp.svg",
+    "logo": "./assets/xcom-mcp.svg",
+    "screenshots": []
+  }
+}

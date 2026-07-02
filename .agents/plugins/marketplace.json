@@ -1,0 +1,20 @@
+{
+  "name": "x-mcp",
+  "interface": {
+    "displayName": "X MCP"
+  },
+  "plugins": [
+    {
+      "name": "xcom-mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/xcom-mcp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
